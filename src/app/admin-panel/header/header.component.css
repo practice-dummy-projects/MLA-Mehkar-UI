@@ -1,0 +1,261 @@
+.maindiv{
+    height : 100%;
+    margin-left : auto;
+    margin-top: 5px;   
+  }
+  
+  .sidenav-container {
+    height: 100%;
+  }
+  
+  .sidenav {
+    width: 200px;
+    background-color : #333333;
+    border-right : 1px solid black;
+  }
+  
+  .mat-toolbar.mat-primary {
+    position: sticky;
+    top: 0;
+    width : auto;
+  }
+  .maindiv{
+      height : 100%;
+      margin-left : 260px;
+    margin-left : auto; 
+  }
+  .menu{
+      color : white;
+      border : 0px ;
+      height : 63px;
+      width : 100px;
+      text-align : center;
+      padding-top : 15px;
+      font-size : 15px;
+      transition : color 1s;
+      padding-right: 25px
+  }
+  .menu:hover{
+      background-color :  #262626;
+      color : white;
+       border-bottom : 0px solid #f3eaeef1 ;  
+  } 
+  
+  a{
+  text-decoration : none;
+  }
+  
+  .listitem{
+      color:white;
+      transition: color 1s;
+      width: 50%;
+  }
+  
+  .listitem:hover{
+      background-color:black;
+      color:white;
+     
+  }
+  
+  .ERP-sidenav-container {
+    flex: 1;
+    height: 88vh;
+    overflow: auto;
+  }
+  
+  .mat-card:not([class*=mat-elevation-z]) {
+    box-shadow: 0 2px 1px -1px rgba(0,0,0,1), 
+                0 1px 1px 0 rgba(0,0,0,1), 
+                0 1px 3px 0 rgba(0,0,0,1);
+  }
+  
+  .heading{
+  font-size: 15px;
+  letter-spacing: 1px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+  .user{
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  
+  }
+
+
+
+
+
+  /* //new */
+
+  
+.shortNameCSS{
+    border: 2px solid whitesmoke;
+    border-radius: 50%;
+    padding: 12%;
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: #673ab7;
+    background: white;
+}
+
+.sidenav-container {
+  height: 100%;
+}
+
+
+.sidenav {
+  width: 200px;
+}
+
+.sidenav .mat-toolbar {
+  background: inherit;
+}
+
+.mat-toolbar.mat-primary {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  
+}
+
+.mat-list-item{
+  font-weight:400;
+  margin-top:0px;
+}
+.mat-menu-item{
+  text-align: center;
+  align-items: center;
+  justify-content: flex-start;
+  display: flex;
+}
+.logo{
+  height:100%;
+}
+
+/* .logout {
+  padding-left: 80%;
+} */
+
+@media (max-width: 600px){
+  .logout {
+     padding-left: 30%;
+  }
+  }
+
+.mat-expansion-panel{
+  width:205px;
+  padding:0px;
+}
+.mat-list-base {
+  padding-top:0px;
+}
+.mat-expansion-panel-header {
+padding:-1px 24px;
+font-size:14px;
+font-weight:500;
+}
+.mat-expansion-panel a{
+  float: left;
+}
+
+@media all and (min-width: 992px) {
+	.navbar .nav-item .dropdown-menu{  display:block; opacity: 0;  visibility: hidden; transition:.3s; margin-top:0;  }
+	.navbar .nav-item:hover .nav-link{ color: brown ; font-weight: bold;  }
+	.navbar .dropdown-menu.fade-down{ top:80%; transform: rotateX(-75deg); transform-origin: 0% 0%; }
+	.navbar .dropdown-menu.fade-up{ top:180%;  }
+	.navbar .nav-item:hover .dropdown-menu{ transition: .3s; opacity:1; visibility:visible; top:100%; transform: rotateX(0deg); }
+}
+
+.ERP-sidenav-container{
+  height: 88.9vh;
+  /* overflow: auto; */
+}
+
+.sidenavCSS{
+  /* height: auto; */
+  /* overflow: scroll; */
+}
+
+.mat-drawer-content {
+  position: relative;
+  z-index: 1;
+  display: block;
+  height: 100%;
+  /* overflow: auto; */
+}
+
+
+
+/* scrollbar apperance */
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 3px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey; 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: darkslategrey; 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #673ab7; 
+}
+
+::ng-deep .mat-menu-item {
+  height: 35px !important;
+  letter-spacing: 1px;
+}
+
+
+
+::ng-deep .mat-menu-panel {
+  min-width: 112px;
+  max-width: 280px;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  /* max-height: calc(100vh - 48px); */
+  border-radius: 4px;
+  outline: 0;
+  min-height: 64px;
+}
+
+
+.manMenuName{
+  text-align: center;
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #673ab7;
+    padding: 0 20px;
+}
+
+.sellerID{
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+
+
+@media all and (max-width: 600px){
+  .sellerID{
+    display: none;
+  }
+
+  .nav-item{
+    display: flex;
+    flex-wrap: wrap;
+  }
+  #navbarSupportedContent{
+    display: flex;
+  }
+}

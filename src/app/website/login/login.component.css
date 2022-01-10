@@ -1,0 +1,84 @@
+/* 
+.container{
+   background-image: url("./../../../assets/images/login.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+  .fields{
+    width : 100%;
+}
+.mat-form-field-invalid .mat-hint {
+    margin-top: 20px;
+}
+
+.mat-input-underline,
+.mat-input-subscript-wrapper,
+.mat-input-ripple {
+  position: initial !important;
+  display: block;
+}
+
+.mat-card:not([class*=mat-elevation-z]) {
+    box-shadow: 0 2px 1px -1px rgba(0,0,0,1), 
+                0 1px 1px 0 rgba(0,0,0,1), 
+                0 1px 3px 0 rgba(0,0,0,1);
+}
+img {
+    border-radius: 20%;
+    text-align: center;
+  }
+
+
+
+
+  
+  .logo { 
+    width: auto;
+    text-align:center;
+  }
+  
+  .logo img {
+    display:inline-block;
+  }  */
+
+  h4{
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #673AB7;
+    line-height: 2rem;
+  }
+
+  .fplink{
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #673ab7;
+  }
+
+  .imgBox{
+    height: 5rem;
+    width: 5rem;
+  }
+
+  .imgBox img{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid #673ab7;
+  }
+
+  .card{
+    background-color: white;
+    outline: none;
+    box-shadow: none;
+    border: none;
+    border-radius: 1px;
+    box-shadow: 0px 0px 15px 0px rgb(0 0 0 / 20%);
+  }
+  .cl1{
+    text-align: center;
+    font-size: 14px;
+    color: grey;
+  }

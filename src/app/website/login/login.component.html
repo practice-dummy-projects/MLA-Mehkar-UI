@@ -1,0 +1,90 @@
+<!-- <div class="container ">
+    <div class="logo">
+        <img src="./assets/images/tennatbook.png" width="100px"  >
+    </div>
+
+<div class="row main-div">
+    <mat-card style="margin:10px">
+        <span class="login">
+            <h3 style="color:crimson">Apartment Parking Management</h3>
+            <h5>Login</h5>
+        </span>
+        <form #loginform="ngForm" (ngSubmit)="onClickSubmit(loginform,info)">
+            <div class="example-container">
+            
+                <mat-form-field class="fields" appearance="outline">
+                    <mat-label>Email Address</mat-label>
+                    <input #emailid="ngModel" name="email" [(ngModel)]="info.email" required pattern="[a-z0-9._]+@[a-z0-9.-]+\.[a-z]{2,}$" class="input" matInput placeholder="">
+                <mat-error *ngIf="emailid?.invalid && (emailid.dirty || emailid.touched)">
+                    <div class="error" *ngIf="emailid.errors.required">Email required</div>
+                    <div class="error" *ngIf="emailid.errors.pattern">Enter Valid email</div>
+                </mat-error>
+            </mat-form-field>
+                <mat-form-field class="fields" appearance="outline">
+                    <input #password="ngModel" pattern="[0-9a-zA-Z.@]+" required   name="password" [(ngModel)]="info.password" type="password" class="input" matInput placeholder="Password" [type]="!hide ? 'password' : 'text'">
+                    <mat-icon matSuffix (click)="hide = !hide">{{hide ? 'visibility' : 'visibility_off'}}</mat-icon>
+                </mat-form-field>
+          
+                <mat-error *ngIf="password?.invalid && (password.dirty || password.touched)" required>
+                    <div class="error" *ngIf="password.errors.required">Password required</div>
+                </mat-error>
+
+                <p>
+                    <a class="link "  routerLink="#">Forgot Password ?</a>
+                </p>
+                <br>
+                <button class="button" color="primary" type="submit" mat-raised-button  >Login</button>&nbsp;&nbsp;
+        
+                
+            </div>
+        </form>
+    </mat-card>
+</div>
+</div> -->
+
+
+<div class="container py-4 bg-light">
+    <br>
+    <div class="row mt-0 ">
+        <div class="col-md-12 d-flex align-items-center justify-content-center">
+            <div class="imgBox">
+                <img src="../../../assets/images/logo.png" alt="">
+            </div>
+        </div>
+    </div>
+
+    <div class="row my-4 d-flex align-items-center justify-content-center">
+        <div class="col-md-4">
+            <mat-card class="card">
+                <h4>Login</h4>
+                <hr>
+                <form #loginform="ngForm" (ngSubmit)="onClickSubmit(loginform,info)">
+
+                    <mat-form-field class="example-full-width" appearance="outline">
+                        <mat-label>Email Address</mat-label>
+                        <input #emailid="ngModel" name="email" [(ngModel)]="info.email" required pattern="[a-z0-9._]+@[a-z0-9.-]+\.[a-z]{2,}$" class="input" matInput placeholder="">
+                    <mat-error *ngIf="emailid?.invalid && (emailid.dirty || emailid.touched)">
+                        <div class="error" *ngIf="emailid.errors.required">Email required</div>
+                        <div class="error" *ngIf="emailid.errors.pattern">Enter Valid email</div>
+                    </mat-error>
+                </mat-form-field>
+
+                <mat-form-field class="example-full-width" appearance="outline">
+                    <mat-label>Password</mat-label>
+                    <input #password="ngModel" pattern="[0-9a-zA-Z.@]+" required   name="password" [(ngModel)]="info.password" type="password" class="input" matInput placeholder="" [type]="!hide ? 'password' : 'text'">
+                    <mat-icon matSuffix (click)="hide = !hide">{{hide ? 'visibility' : 'visibility_off'}}</mat-icon>          
+                <mat-error *ngIf="password?.invalid && (password.dirty || password.touched)" required>
+                    <div class="error" *ngIf="password.errors.required">Password required</div>
+                </mat-error>
+            </mat-form-field>
+
+            <p class="text-center"><a class="fplink"  routerLink="#">Forgot Password ?</a></p>
+
+            <button class="submitBtn w-100">Login</button>
+
+            <p class="cl1 mt-1">Dont have an account ? <br> <a class="fplink"  routerLink="#">Click here</a></p>
+                </form>
+            </mat-card>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,101 @@
+
+@media screen and (max-width: 960px) {
+    .mat-table {
+      border: 0;
+      vertical-align: middle
+    }
+  
+    .mat-table caption {
+      font-size: 1em;
+    }
+    
+     /* Enable this to hide header */
+    .mat-table .mat-header-cell {
+      
+      border: 10px solid;
+      clip: rect(0 0 0 0);
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      position: absolute;
+      width: 1px;
+    }
+   
+    .mat-table .mat-row {
+      border-bottom: 5px solid #ddd;
+      display: block;
+    }
+
+    .mat-table .mat-cell {
+      border-bottom: 1px solid #ddd;
+      display: block;
+      font-size: 1em;
+      text-align: right;
+      font-weight: bold;
+      height:30px;
+      margin-bottom: 4%;
+      margin-right: 15px;
+      margin-left: 5%;
+    }
+
+    .router-link-active {
+      color: #000;
+      font-weight: bold;
+    }
+    .mat-table .mat-cell:before {
+      content: attr(data-label);
+      float: left;
+      text-transform: uppercase;
+      font-weight: normal;
+      
+      font-size: .85em;
+    }
+    .mat-table .mat-cell:last-child {
+      border-bottom: 0;
+    }
+      .mat-table .mat-cell:first-child {
+      margin-top: 4%;
+    }
+    mat-cell:first-of-type, mat-footer-cell:first-of-type, mat-header-cell:first-of-type{
+      padding-left:0px !important;
+    }
+     mat-header-row{
+      display: none !important;
+    }
+  }
+
+.mat-tooltip{
+  font-size: 13px !important;
+}
+
+.example-form{
+  width: 100%;
+}
+.example-full-width {
+  width: 100%;
+}
+
+
+
+mat-label  {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+input{
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+mat-option{
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.mat-form-field-infix{
+  font-size: 13px;
+}
+.mat-form-field-appearance-outline .mat-form-field-wrapper {
+  margin: 0;
+}
+/* form css ends  */

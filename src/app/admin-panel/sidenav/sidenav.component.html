@@ -1,0 +1,99 @@
+<mat-sidenav-container class="sidenav-container">
+  <mat-accordion>
+    <mat-nav-list>
+
+      <mat-nav-list routerLink='./'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>grid_view</mat-icon>Dashboard</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <mat-nav-list routerLink='./forms/test'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>assignment</mat-icon>Test</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <mat-nav-list routerLink='../navigation/inventory'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>edit_calendar</mat-icon>Inventory</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <mat-nav-list routerLink='../navigation/manufacturing'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>precision_manufacturing</mat-icon>Manufacturing</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <mat-nav-list routerLink='../navigation/manageuser'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>edit_note</mat-icon>Manage User</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <mat-nav-list routerLink='../navigation/accounting'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>account_balance_wallet</mat-icon>Accounting</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <!-- <mat-nav-list routerLink='../navigation/reports'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>receipt_long</mat-icon>Reports</span>
+        </mat-panel-title>
+      </mat-nav-list> -->
+
+      <mat-nav-list routerLink='../navigation/invoices'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>receipt</mat-icon>Invoice</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <mat-nav-list  routerLink='../navigation/others'>
+        <mat-panel-title class="singleMenu">
+          <span  mat-menu-item><mat-icon>format_list_bulleted</mat-icon>Others</span>
+        </mat-panel-title>
+      </mat-nav-list>
+
+      <!-- <mat-expansion-panel >
+        <mat-expansion-panel-header>
+          <mat-panel-title class="expPanel">
+            <mat-icon>dashboard</mat-icon>&nbsp; 
+            <span>Dashboard</span>
+          </mat-panel-title>
+        </mat-expansion-panel-header>
+        <div class="submenus">
+          <a  mat-menu-item>Dashboard</a>
+          <a  mat-menu-item>Dashboard</a>
+        </div>
+      </mat-expansion-panel> -->
+
+      <!-- <mat-expansion-panel (opened)="panelOpenState = true" (closed)="panelOpenState = false">
+        <mat-expansion-panel-header>
+          <mat-panel-title class="expPanel">
+            <mat-icon>menu_book</mat-icon>&nbsp; 
+            <span>Master</span>
+          </mat-panel-title>
+        </mat-expansion-panel-header>
+        <div class="submenus">
+          <a [routerLink]="['../navigation/master/party']" mat-menu-item>Party</a>
+          <a [routerLink]="['../navigation/master/product']" mat-menu-item>Product</a>
+          <a [routerLink]="['../navigation/master/category']" mat-menu-item>Category</a>
+        </div>
+      </mat-expansion-panel> -->
+
+      <!-- <mat-expansion-panel (opened)="panelOpenState = true" (closed)="panelOpenState = false">
+        <mat-expansion-panel-header>
+          <mat-panel-title>
+            <mat-icon>menu_book</mat-icon>&nbsp; List
+          </mat-panel-title>
+
+        </mat-expansion-panel-header>
+        <mat-list>
+          <mat-list-item [routerLink]="['../navigation/approve_post']">View List</mat-list-item>
+        </mat-list>
+      </mat-expansion-panel> -->
+    </mat-nav-list>
+  </mat-accordion>
+</mat-sidenav-container>
