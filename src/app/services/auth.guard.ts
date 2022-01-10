@@ -24,7 +24,7 @@ export class AuthGuard implements CanActivate {
         //   width: '500px',
         //   data: {message : 'You are not logged in ! Please login to continue'}
         // });
-        alert('Not logged in')
+        alert('Please login to continue.')
         return false;
       }
   }

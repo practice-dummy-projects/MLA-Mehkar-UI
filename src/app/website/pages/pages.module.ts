@@ -4,6 +4,9 @@ import { HomeComponent } from './home/home.component';
 import { MatModule } from 'src/app/services/mat.module';
 import { Routes, RouterModule } from '@angular/router';
 import { AboutUsComponent } from './about-us/about-us.component';
+import { NewsComponent } from './news/news.component';
+import { AutobiographyComponent } from './autobiography/autobiography.component';
+import { ContactUsComponent } from './contact-us/contact-us.component';
 
 export const routes: Routes = [
   {
@@ -17,11 +20,23 @@ export const routes: Routes = [
   {
     path: 'aboutus',
     component: AboutUsComponent
+  },
+  {
+    path: 'autobiography',
+    component: AutobiographyComponent
+  },
+  {
+    path: 'contactus',
+    component: ContactUsComponent
+  },
+  {
+    path: 'news',
+    component: NewsComponent
   }
 ]
 
 @NgModule({
-  declarations: [HomeComponent, AboutUsComponent],
+  declarations: [HomeComponent, AboutUsComponent, NewsComponent, AutobiographyComponent, ContactUsComponent],
   imports: [
     CommonModule,
     RouterModule.forChild(routes),

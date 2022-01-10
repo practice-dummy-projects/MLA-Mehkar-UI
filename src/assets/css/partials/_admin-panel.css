@@ -1,0 +1,14 @@
+.title{
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    margin-top: 3px;
+}
+
+.title::before{
+    content: '';
+    position: absolute;
+    height: 27px;
+    width: 4px;
+    background-color: var(--admin-panel-theme-color);
+}

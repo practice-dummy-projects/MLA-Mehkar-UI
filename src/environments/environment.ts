@@ -4,7 +4,7 @@
 
 export const environment = {
   production: false,
-  path:'http://localhost:5005'
+  path:'http://localhost:1000'
   //  path:'http://103.154.233.107:5009'
 };
 

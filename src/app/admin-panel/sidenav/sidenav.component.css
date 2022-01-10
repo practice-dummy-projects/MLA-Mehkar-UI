@@ -65,10 +65,10 @@ font-weight:500;
   font-weight: 400;
 }
 .singleMenu:hover mat-icon{
-  color:#E18A07;
+  color:var(--admin-panel-theme-color);
 }
 .singleMenu:hover span{
-  color:#E18A07;
+  color:var(--admin-panel-theme-color);
 }
 .singleMenu span{
   letter-spacing: 1px;
