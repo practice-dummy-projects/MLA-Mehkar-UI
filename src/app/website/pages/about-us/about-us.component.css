@@ -1,0 +1,42 @@
+.svg-size{
+    height: 75vh;
+}
+
+.about-title{
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.our-company{
+    color: var(--website-theme-color);
+}
+
+.about-info{
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.social-icons{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.social-icons li{
+    margin : 0 0.5%;
+    cursor: pointer;
+}
+
+.website{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.website-title{
+    font-size: 13px;
+    letter-spacing: 0.4px;
+    color: rgb(104, 104, 104);
+}

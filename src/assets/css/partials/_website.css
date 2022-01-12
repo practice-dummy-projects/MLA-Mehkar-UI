@@ -4,3 +4,80 @@
         --facebook-color :  #3b5998;
         --admin-panel-theme-color : orange;
     }
+
+    .home-breadcrumb{
+        border-radius: 50%;
+        border: 1px solid var(--website-theme-color);
+        font-size: 22px;
+        color: var(--website-theme-color);
+    }
+
+    .home-breadcrumb:hover{
+        border: 1px solid var(--website-theme-color);
+        color: var(--website-theme-color);
+    }
+
+    .breadcrumb-item a{
+        color: var(--website-theme-color);
+    }
+
+    .breadcrumb-active{
+        font-size: 17px;
+        letter-spacing: 1px;
+    }
+
+
+    .title-font-css{
+        font-size: 20px;
+        color: var(--website-theme-color);
+        font-weight: 600;
+        letter-spacing: 1px;
+    }
+
+    .sub-info-font-css{
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    color: #495057;
+    }
+
+    .subtitle-font-css{
+        font-size: 16px;
+    color: var(--website-theme-color);
+    letter-spacing: 0.4px;
+    font-weight: 500;
+    }
+
+
+    .read-more{
+        color: var(--website-theme-color);
+        cursor: pointer;
+        font-weight: 600;
+    }
+
+    .view-all-news{
+        color: var(--website-theme-color);
+        text-align: end;
+        cursor: pointer;
+    }
+
+    .bg-grey{
+        background-color: #f2f2f2;
+    }
+
+    .red-snackbar{
+        background-color:red;
+        color: white;
+    }
+
+    .green-snackbar{
+        background-color:green;
+        color: white;
+    }
+
+    .newsletter-subscribe-btn{
+        border: navajowhite;
+        padding: 10px;
+        letter-spacing: 1px;
+        color: white;
+        background: var(--website-theme-color);
+    }

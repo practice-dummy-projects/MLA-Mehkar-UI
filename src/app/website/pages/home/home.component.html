@@ -1,6 +1,168 @@
-<div id="slider">
-    <figure>
-          <img *ngFor="let d of imageArray" [src]="d.imgUrl">
-    </figure>
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active imgBox">
+        <img class="d-block w-100" [src]="imageArray[0].imgUrl" alt="First slide">
+      </div>
+      <div class="carousel-item imgBox" *ngFor="let d of imageArray">
+        <img class="d-block w-100" [src]="d.imgUrl" alt="Second slide">
+      </div>
+    </div>
+  </div>
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <mat-card class="card shadow mb-4">
+
+                <div data-aos="fade-right" class="row py-4 bg-grey">
+                  <div class="col-md-12">
+                    <span class="title-font-css" >मतदारसंघा विषयी</span><br>
+                    <span class="sub-info-font-css">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident debitis ipsum ea. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum optio possimus incidunt. Eius voluptatum labore voluptas quaerat veritatis assumenda quidem minima molestiae architecto? Ullam temporibus iusto voluptatum velit dolores neque, dolor, ut, magnam voluptas beatae soluta minima. Rerum dolorum eaque ex esse doloribus. Ad quod vitae possimus inventore iusto nisi consectetur nobis porro nostrum quia odit doloribus rerum maiores, in molestias quibusdam? Esse, voluptas veniam. Dolor veniam ipsum ut totam perferendis ab, asperiores quas dolores accusantium nisi impedit ad molestiae aut esse voluptatem ipsam delectus odio doloremque animi excepturi ipsa facere labore dignissimos? Porro eveniet ab quidem saepe perspiciatis quasi?</span>
+                  </div>
+                </div>
+                <hr>
+
+                <div data-aos="fade-right" class="row py-4">
+                  <div class="col-md-12">
+                    <span class="title-font-css" >ध्येय व उद्दिष्ट</span>
+                    <div class="row">
+                      <div class="col-md-4">
+                        <div class="imgBox2">
+                          <img src="../../../../assets/images/img1.jfif" alt="">
+                        </div>
+                      </div>
+                      <div class="col-md-8">
+                        <span class="subtitle-font-css">एक स्वप्न सर्वसमावेशक समाजाचे</span><br>
+                        <span class="sub-info-font-css">विकासाची आश्चर्यकारक आणि स्पष्ट दृष्टी. <br>स्पष्ट ध्येय,
+                          धडक कृती!</span><br>
+                        <hr>
+
+                        <span class="subtitle-font-css">मानवतेला प्रेरणा देनारे</span><br>
+                        <span class="sub-info-font-css">समाजरचनेतील शेवटच्या घटकालाही समान संधी मिळावी, खेड्या-पाड्यात, गावात-शहरात कृषी-औद्योगिक विकासाला गती लाभावी, महिलांच्या कुशलतेला आर्थिक प्रगतीची जोड मिळावी आणि युवकांच्या मनगटाला ताकद मिळावी</span>
+                      </div>
+                    </div>
+                 
+                  </div>
+                </div>
+                <hr>
+
+                <div data-aos="fade-right" class="row py-4 bg-grey">
+                  <div class="col-md-12">
+                    <div class="d-flex justify-content-between" >
+                      <span class="title-font-css">बातम्या व माहिती</span>
+                      <span class="view-all-news" routerLink="/news">सर्व बातम्या पहा</span>
+                    </div>
+                    <div class="row">
+                      <div *ngFor="let d of newsArray" class="col-md-4 mb-1">
+                          <mat-card>
+                            <div class="imgBox3">
+                              <img src="../../../../assets/images/img1.jfif" alt="">
+                            </div>
+                            <div class="date mt-1">{{d.date}}</div>
+                            <p class="sub-info-font-css ellipsis">{{d.news}}</p>
+                         <small class="read-more" href="">अधिक वाचा...</small>
+                          </mat-card>
+                        </div>                      
+                   
+                    </div>
+                  </div>
+                </div>
+                <hr>
+
+
+                <div data-aos="fade-right" class="row py-4">
+                  <div class="col-md-12">
+                    <span class="title-font-css" >जीवनचरित्र</span>
+                    <div class="row">
+                    
+                      <div class="col-md-8">
+                        <span class="subtitle-font-css">मानवतेला प्रेरणा देनारे जीवनचरित्र</span><br>
+                        <p class="sub-info-font-css autobiography-ellipsis">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore quo consequatur pariatur molestiae aut, deserunt asperiores debitis quaerat amet rerum accusamus voluptatibus veritatis soluta. Maiores nisi culpa similique. Aliquid, dolore aspernatur nostrum enim ratione earum laborum maiores omnis officiis error dicta tempore expedita optio, quia praesentium inventore pariatur reiciendis quasi!Lorem Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident eligendi temporibus dolores iste assumenda numquam laborum aliquid harum atque error, animi rerum? Fugiat adipisci iste sit unde aut eius repellendus hic modi qui? Cum debitis possimus nihil iste tempora ratione corrupti, provident est, laudantium, doloremque neque! Doloremque maxime illo corrupti. ipsum dolor sit amet consectetur, adipisicing elit. Sit neque pariatur corporis numquam tempora odio beatae maxime optio, praesentium sunt error architecto distinctio quos perferendis? Iusto omnis culpa odio laudantium, enim praesentium iure laboriosam est porro doloremque maxime. Nisi veritatis rem ipsum. Excepturi nobis itaque sapiente rem obcaecati qui? Dicta?</p>
+                        <small class="read-more" routerLink="/autobiography">अधिक वाचा...</small>
+                      </div>
+                      <div class="col-md-4">
+                        <div class="imgBox3">
+                          <img src="../../../../assets/images/img1.jfif" alt="">
+                        </div>
+                      </div>
+                    </div>
+                 
+                  </div>
+                </div>
+                <hr>
+
+                <div data-aos="fade-right" class="row py-4 bg-grey">
+                  <div class="col-md-12">
+                    <div class="d-flex justify-content-between" >
+                      <span class="title-font-css">छायाचित्रे</span>
+                      <span class="view-all-news" routerLink="/gallery">सर्व छायाचित्रे पहा</span>
+                    </div>
+                    <div class="row">
+                      <div *ngFor="let d of imageGalleryArray" class="col-md-3">
+                        <div class="imgBox3">
+                          <img [src]="d.imageUrl" alt="">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <hr>
+
+
+                <div data-aos="fade-right" class="row py-4  demo-wrap">
+                  <img
+                  class="demo-bg"
+                  src="https://media.istockphoto.com/photos/political-speech-picture-id622974056?b=1&k=20&m=622974056&s=170667a&w=0&h=LlhQ64SOnmPbg6YNg9NeWXWIY6QsUQzqLhR2vfy7YHo="
+                  alt=""
+                >
+                  <div class="col-md-12">
+                    <span class="title-font-css text-white" >आमच्या वृत्तपत्राची सदस्यता घ्या</span>
+                    <div class="row">
+                    
+                      <div class="col-md-4 form demo-content">
+                        <form #newsletterForm="ngForm" (ngSubmit)="onClickSubmit(newsletterForm,info)">
+
+                          <mat-form-field class="example-full-width" appearance="outline">
+                            <mat-label>Name</mat-label>
+                            <input #name="ngModel" name="name" [(ngModel)]="info.name" required  class="input" matInput placeholder="">
+                        <mat-error *ngIf="name?.invalid && (name.dirty || name.touched)">
+                            <div class="error" *ngIf="name.errors.required">Name required</div>
+                        </mat-error>
+                    </mat-form-field>
+
+                          <mat-form-field class="example-full-width" appearance="outline">
+                              <mat-label>Email</mat-label>
+                              <input #emailid="ngModel" name="email" [(ngModel)]="info.email" required pattern="[a-z0-9._]+@[a-z0-9.-]+\.[a-z]{2,}$" class="input" matInput placeholder="">
+                          <mat-error *ngIf="emailid?.invalid && (emailid.dirty || emailid.touched)">
+                              <div class="error" *ngIf="emailid.errors.required">Email required</div>
+                              <div class="error" *ngIf="emailid.errors.pattern">Enter Valid email</div>
+                          </mat-error>
+                      </mat-form-field>
+
+                      <mat-form-field class="example-full-width" appearance="outline">
+                        <mat-label>PIN Code</mat-label>
+                        <input #pin="ngModel" name="pin" [(ngModel)]="info.pin" required maxlength="6" pattern="[0-9]{6}" class="input" matInput placeholder="">
+                    <mat-error *ngIf="pin?.invalid && (emailid.dirty || emailid.touched)">
+                        <div class="error" *ngIf="pin.errors.required">Email required</div>
+                        <div class="error" *ngIf="pin.errors.pattern">Enter Valid PIN</div>
+                    </mat-error>
+                </mat-form-field>
+
+                <button class="newsletter-subscribe-btn w-100">Submit</button>
+                      </form>
+                      </div>
+                    </div>
+                 
+                  </div>
+                </div>
+
+
+            </mat-card>
+        </div>
+    </div>
 </div>
 
+
+<button (click)="topFunction()" id="goToTop" matTooltip="Go to top"><i class="fa fa-arrow-circle-up"></i></button>
