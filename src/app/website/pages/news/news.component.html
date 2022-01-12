@@ -13,7 +13,22 @@
 
         <div class="col-md-12">
             <mat-card class="card shadow mb-4">
-                data will appear here Lorem 
+                <mat-card data-aos="fade-up" class="mb-2" *ngFor="let d of newsArray">
+                    <div class="row" >
+                        <div class="col-md-4">
+                            <div class="imgBox">
+                                <img [src]="d.imgurl" alt="">
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            
+                            <div class="date mt-1">{{d.date}}</div>
+                            <span class="subtitle-font-css">{{d.title}}</span>
+                            <p class="sub-info-font-css ellipsis">{{d.news}}</p>
+                         <small class="read-more" routerLink="/detail-news">अधिक वाचा...</small>
+                        </div>
+                    </div>
+                </mat-card>
             </mat-card>
         </div>
     </div>

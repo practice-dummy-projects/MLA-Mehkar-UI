@@ -58,11 +58,12 @@
                       <div *ngFor="let d of newsArray" class="col-md-4 mb-1">
                           <mat-card>
                             <div class="imgBox3">
-                              <img src="../../../../assets/images/img1.jfif" alt="">
+                              <img [src]="d.imgurl" alt="">
                             </div>
                             <div class="date mt-1">{{d.date}}</div>
+                            <span class="subtitle-font-css">{{d.title}}</span>
                             <p class="sub-info-font-css ellipsis">{{d.news}}</p>
-                         <small class="read-more" href="">अधिक वाचा...</small>
+                         <small class="read-more" routerLink="/detail-news">अधिक वाचा...</small>
                           </mat-card>
                         </div>                      
                    

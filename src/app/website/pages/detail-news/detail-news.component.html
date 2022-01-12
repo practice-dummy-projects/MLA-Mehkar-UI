@@ -1,0 +1,35 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                      <li class="breadcrumb-item"><a routerLink="/home">
+                          <mat-icon class="home-breadcrumb">home</mat-icon>
+                      </a></li>
+                      <li class="breadcrumb-item"><a routerLink="/news">बातम्या</a></li>
+                      <li class="breadcrumb-item active breadcrumb-active" aria-current="page">संपूर्ण बातमी</li>
+                    </ol>
+                  </nav>
+        </div>
+
+        <div class="col-md-12">
+            <mat-card  class="card shadow mb-4">
+                <div class="mb-2" *ngFor="let d of newsArray">
+                    <div class="row" >
+                        <div  class="col-md-4">
+                            <div class="imgBox">
+                                <img [src]="d.imgurl" alt="">
+                            </div>
+                        </div>
+                        <div  class="col-md-8">
+                            <button routerLink="/news" class="mt-2 mt-md-0" id="goToTop" matTooltip="Back"><i class="fa fa-arrow-circle-left"></i>&nbsp;मागे जा</button>
+                            <div class="date mt-1">{{d.date}}</div>
+                            <span class="subtitle-font-css">{{d.title}}</span>
+                            <p class="sub-info-font-css">{{d.news}}</p>
+                        </div>
+                    </div>
+                </div> 
+            </mat-card>
+        </div>
+    </div>
+</div>

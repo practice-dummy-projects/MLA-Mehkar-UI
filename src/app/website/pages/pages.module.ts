@@ -8,6 +8,7 @@ import { NewsComponent } from './news/news.component';
 import { AutobiographyComponent } from './autobiography/autobiography.component';
 import { ContactUsComponent } from './contact-us/contact-us.component';
 import { GalleryComponent } from './gallery/gallery.component';
+import { DetailNewsComponent } from './detail-news/detail-news.component';
 
 export const routes: Routes = [
   {
@@ -37,11 +38,15 @@ export const routes: Routes = [
   {
     path: 'gallery',
     component: GalleryComponent
+  },
+  {
+    path: 'detail-news',
+    component: DetailNewsComponent
   }
 ]
 
 @NgModule({
-  declarations: [HomeComponent, AboutUsComponent, NewsComponent, AutobiographyComponent, ContactUsComponent, GalleryComponent],
+  declarations: [HomeComponent, AboutUsComponent, NewsComponent, AutobiographyComponent, ContactUsComponent, GalleryComponent, DetailNewsComponent],
   imports: [
     CommonModule,
     RouterModule.forChild(routes),
