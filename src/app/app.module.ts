@@ -58,7 +58,7 @@ import { HttpClientModule,HttpClient } from '@angular/common/http';
 import {  HTTP_INTERCEPTORS } from '@angular/common/http';
 import { ErrorIntercept } from './services/error.interceptor';
 import { MatSnackBarComponent } from './sharecomponent/mat-snack-bar/mat-snack-bar.component';
-import { NgxSpinnerModule } from "ngx-spinner";
+import { NgxSpinnerModule, NgxSpinnerService } from "ngx-spinner";
 import { DatePipe } from '@angular/common'
 import {TranslateLoader, TranslateModule} from '@ngx-translate/core';
 import {TranslateHttpLoader} from '@ngx-translate/http-loader';
@@ -141,7 +141,7 @@ providers: [ {
   provide: HTTP_INTERCEPTORS,
   useClass: ErrorIntercept,
   multi: true
-},DataServiceService,MatSnackBarComponent,NgxSpinnerModule,DatePipe,
+},DataServiceService,MatSnackBarComponent,NgxSpinnerModule,DatePipe,NgxSpinnerService,
 {provide: MAT_DATE_LOCALE, useValue: 'en-GB'}],
 
   bootstrap: [AppComponent]

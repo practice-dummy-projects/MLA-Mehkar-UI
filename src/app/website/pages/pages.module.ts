@@ -9,6 +9,7 @@ import { AutobiographyComponent } from './autobiography/autobiography.component'
 import { ContactUsComponent } from './contact-us/contact-us.component';
 import { GalleryComponent } from './gallery/gallery.component';
 import { DetailNewsComponent } from './detail-news/detail-news.component';
+import { NgImageSliderModule } from 'ng-image-slider';
 
 export const routes: Routes = [
   {
@@ -50,7 +51,8 @@ export const routes: Routes = [
   imports: [
     CommonModule,
     RouterModule.forChild(routes),
-    MatModule
+    MatModule,
+    NgImageSliderModule
   ]
 })
 export class PagesModule { }

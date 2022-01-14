@@ -1,5 +1,5 @@
 .svg-size{
-    height: 75vh;
+    height: 70vh;
 }
 
 .about-title{
@@ -39,4 +39,16 @@
     font-size: 13px;
     letter-spacing: 0.4px;
     color: rgb(104, 104, 104);
+}
+
+.structure{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width:600px){
+    .structure{
+        display: block;
+    }
 }
