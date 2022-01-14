@@ -11,6 +11,7 @@ export class WebsiteHeaderComponent implements OnInit {
 
   constructor() { }
 
+
 //    navLinks = document.querySelectorAll('.nav-item');
 //  menuToggle = document.getElementById('navbarNav');
 //  bsCollapse = new bootstrap.Collapse(this.menuToggle);

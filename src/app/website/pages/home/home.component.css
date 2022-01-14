@@ -11,11 +11,18 @@
 
 }
 
+.display-on-mobile{
+    display: none;
+}
+
 @media (max-width:600px){
 	.imgBox{
 		height: 45vh;
 		width: 100%;
 	}
+    .display-on-mobile{
+        display: block;
+    }
 }
 
 .card{
