@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, ElementRef, OnInit, ViewChild } from '@angular/core';
 import { Router } from '@angular/router';
 import { NgxSpinnerService } from 'ngx-spinner';
 import { DataServiceService } from 'src/app/services/api-data-service';
@@ -30,24 +30,13 @@ export class NewsComponent implements OnInit {
     this.getData();
   }
 
-  fb(e) {
-    let url = 'www.facebook.com';
-    e.preventDefault();
-    var facebookWindow = window.open(
-      'https://www.facebook.com/sharer/sharer.php?u='+ 'Use Referral code ->' + 1234 + '   to join the newest fantasy sports platform' +  url + '. Earn extra points along with lots of exciting prizes. Don’t delay, join the match today! url',
-      'facebook-popup',
-      'height=350,width=600'
-    );
-    if (facebookWindow.focus) {
-      facebookWindow.focus();
-    }
-    return false;
-  }
-
   pageChange(e){
     this.currentPage = e;
     this.getData();
   }
+
+  
+
 
   getData(){
     this.spinner.show();
