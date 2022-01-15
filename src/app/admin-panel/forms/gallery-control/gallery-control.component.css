@@ -1,0 +1,64 @@
+h4{
+    font-size: 17px;
+    letter-spacing: 1px;
+    margin-top: 1rem;
+}
+
+.example-full-width{
+    width: 100%;
+}
+
+.imgData{
+    margin:2rem 5px;
+    text-align: center;
+    border: 1px solid lightgrey;
+}
+.imgBox{
+    height: 10rem;
+    width: 10rem;
+}
+
+.imgBox img{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+.caption{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.date{
+    font-size: 11px;
+    font-weight: 100;
+    color: grey;
+}
+
+
+.remove-image {
+    display: none;
+    position: relative;
+    bottom: 106%;
+    left: 50%;
+    border-radius: 1em;
+    padding: 0px 4px 0px;
+    text-decoration: none;
+    font: 700 21px/20px sans-serif;
+    background: #555;
+    border: 2px solid #fff;
+    color: #FFF;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 50%), inset 0 2px 4px rgb(0 0 0 / 30%);
+    text-shadow: 0 1px 2px rgb(0 0 0 / 50%);
+    transition: background 0.5s;
+}
+    
+    .remove-image:hover {
+     background: #E54E4E;
+      padding: 3px 7px 5px;
+
+    }
+    .remove-image:active {
+     background: #E54E4E;
+    }

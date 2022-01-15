@@ -45,7 +45,7 @@ img {
   h4{
     font-size: 20px;
     letter-spacing: 1px;
-    color: #673AB7;
+    color: var(--admin-panel-theme-color);
     line-height: 2rem;
   }
 
@@ -81,4 +81,13 @@ img {
     text-align: center;
     font-size: 14px;
     color: grey;
+  }
+
+
+  .submitBtn{
+    color: var(--admin-panel-theme-color);
+    border: 1px solid;
+    letter-spacing: 1px;
+    font-weight: 500;
+    background: #fff;
   }

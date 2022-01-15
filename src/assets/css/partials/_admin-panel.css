@@ -12,3 +12,32 @@
     width: 4px;
     background-color: var(--admin-panel-theme-color);
 }
+
+
+.fileUploadLabel{
+    color: grey;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.admin-theme-submit-btn{
+    border: 1px solid grey;
+    padding: 5px 1rem;
+    color: #fff;
+    background: var(--admin-panel-theme-color)
+}
+
+.admin-theme-viewhide-btn{
+    font-size: 14px;
+    border: 1px solid grey;
+    color: #fff;
+    background: var(--admin-panel-theme-color)
+}
+
+.card-margin{
+    margin: 14px;
+}
+
+.pointer{
+    cursor: pointer;
+}

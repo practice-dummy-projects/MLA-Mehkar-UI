@@ -1,3 +1,5 @@
+<a href="#" (click)="fb($event)"><img src="assets/imgs/fb.svg"/></a>
+
 <div class="container">
     <div class="row">
         <div class="col-md-12">
@@ -17,15 +19,18 @@
                     <div class="row" >
                         <div class="col-md-4">
                             <div class="imgBox">
-                                <img [src]="d.imgurl" alt="">
+                                <img [src]="d.image" alt="">
                             </div>
                         </div>
                         <div class="col-md-8">
                             
-                            <div class="date mt-1">{{d.date}}</div>
-                            <span class="subtitle-font-css">{{d.title}}</span>
-                            <p class="sub-info-font-css ellipsis">{{d.news}}</p>
-                         <small class="read-more" routerLink="/detail-news">अधिक वाचा...</small>
+                            <div class="date mt-1">{{d.dateOfEntry | date}}</div>
+                            <div class="ellipsis">
+                                <span class="subtitle-font-css">{{d.title}}</span>
+                                <p class="sub-info-font-css ">{{d.news}}</p>
+                            </div>
+
+                         <small class="read-more" (click)="viewNews(d)">अधिक वाचा...</small>
                         </div>
                     </div>
                 </mat-card>

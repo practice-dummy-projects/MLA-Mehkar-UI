@@ -15,16 +15,7 @@
             <mat-card class="card shadow mb-4">
                 <!-- <ng-image-slider  [images]="imageArray" #nav></ng-image-slider> -->
                 <div class="image-container">
-                    <img data-aos="fade-up"  *ngFor="let d of imageArray | paginate: { itemsPerPage: itemsPerPage, currentPage: currentPage ,totalItems:totalItems};let i=index" matTooltip="title" [src]="d.image">
-                    <img src="https://source.unsplash.com/1300x1200/?lebanon">
-                    <img src="https://source.unsplash.com/1300x1200/?qatar">
-                    <img src="https://source.unsplash.com/1300x1200/?uae">
-                    <img src="https://source.unsplash.com/1300x1200/?kuwait">
-                    <img src="https://source.unsplash.com/1300x1200/?oman">
-                    <img src="https://source.unsplash.com/1300x1200/?turkey">
-                    <img src="https://source.unsplash.com/1300x1200/?iran">
-                    <img src="https://source.unsplash.com/1300x1200/?jordan">
-                    <img src="https://source.unsplash.com/1300x1200/?Kuwait">
+                    <img data-aos="fade-up"  *ngFor="let d of imageArray | paginate: { itemsPerPage: itemsPerPage, currentPage: currentPage ,totalItems:totalItems};let i=index" [matTooltip]="d.title" [src]="d.image">
                   </div>
 
                   <div class="text-right mt-2">

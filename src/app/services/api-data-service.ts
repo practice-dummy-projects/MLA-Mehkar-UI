@@ -405,7 +405,7 @@ export class DataServiceService {
 			headers = headers.set('x-access-token',  this.AuthToken);
 
 			if(id!=""){
-			var conf = confirm("Are you sure?");
+			// var conf = confirm("Are you sure?");
 			
 			// if(!conf){
 			// 	return resolve();
@@ -414,7 +414,7 @@ export class DataServiceService {
 			this.http.delete(this.serverPath + api + "/" + id, { headers : headers })
 			.subscribe(data => {
 				resolve(data);
-				alert("Record Deleted Successfully.");
+				// alert("Record Deleted Successfully.");
 			}, err => {
 				//this.showErr(err);
 				reject(err);

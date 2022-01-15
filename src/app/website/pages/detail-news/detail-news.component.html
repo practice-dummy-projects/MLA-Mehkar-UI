@@ -18,12 +18,12 @@
                     <div class="row" >
                         <div  class="col-md-4">
                             <div class="imgBox">
-                                <img [src]="d.imgurl" alt="">
+                                <img [src]="d.image" alt="">
                             </div>
                         </div>
                         <div  class="col-md-8">
                             <button routerLink="/news" class="mt-2 mt-md-0" id="goToTop" matTooltip="Back"><i class="fa fa-arrow-circle-left"></i>&nbsp;मागे जा</button>
-                            <div class="date mt-1">{{d.date}}</div>
+                            <div class="date mt-1">{{d.dateOfEntry | date}}</div>
                             <span class="subtitle-font-css">{{d.title}}</span>
                             <p class="sub-info-font-css">{{d.news}}</p>
                         </div>
