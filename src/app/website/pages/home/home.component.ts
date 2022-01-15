@@ -56,10 +56,18 @@ export class HomeComponent implements OnInit {
       this._snackBar.openSnackBar('Enter details!', 'Close', 'red-snackbar');
     } else {
       console.log(this.info);
-      this._snackBar.openSnackBar('Subscribed newsletter successfully !', 'Close', 'green-snackbar');
-      newsletterForm.formDirective.resetForm();
-    }
+      this.api.postData('/newsletter/addNewsletter', info).then((data: any) => {
+       console.log(data);
+       if(data.status=='201'){
+        this._snackBar.openSnackBar(data.message, 'Close', 'red-snackbar');
+       }else{
+        this._snackBar.openSnackBar('Subscribed newsletter successfully !', 'Close', 'green-snackbar');
+        newsletterForm.formDirective.resetForm();
+       }
+      
+    })
 
+    }
   }
 
   @HostListener("window:scroll", []) onWindowScroll() {

@@ -140,17 +140,17 @@
 
                           <mat-form-field class="example-full-width" appearance="outline">
                               <mat-label>Email</mat-label>
-                              <input #emailid="ngModel" name="email" [(ngModel)]="info.email" required pattern="[a-z0-9._]+@[a-z0-9.-]+\.[a-z]{2,}$" class="input" matInput placeholder="">
-                          <mat-error *ngIf="emailid?.invalid && (emailid.dirty || emailid.touched)">
-                              <div class="error" *ngIf="emailid.errors.required">Email required</div>
-                              <div class="error" *ngIf="emailid.errors.pattern">Enter Valid email</div>
+                              <input #email="ngModel" name="email" [(ngModel)]="info.email" required pattern="[a-z0-9._]+@[a-z0-9.-]+\.[a-z]{2,}$" class="input" matInput placeholder="">
+                          <mat-error *ngIf="email?.invalid && (email.dirty || email.touched)">
+                              <div class="error" *ngIf="email.errors.required">Email required</div>
+                              <div class="error" *ngIf="email.errors.pattern">Enter Valid email</div>
                           </mat-error>
                       </mat-form-field>
 
                       <mat-form-field class="example-full-width" appearance="outline">
                         <mat-label>PIN Code</mat-label>
                         <input #pin="ngModel" name="pin" [(ngModel)]="info.pin" required maxlength="6" pattern="[0-9]{6}" class="input" matInput placeholder="">
-                    <mat-error *ngIf="pin?.invalid && (emailid.dirty || emailid.touched)">
+                    <mat-error *ngIf="pin?.invalid && (email.dirty || email.touched)">
                         <div class="error" *ngIf="pin.errors.required">Email required</div>
                         <div class="error" *ngIf="pin.errors.pattern">Enter Valid PIN</div>
                     </mat-error>

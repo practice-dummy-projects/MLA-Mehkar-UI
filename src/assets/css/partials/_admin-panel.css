@@ -41,3 +41,13 @@
 .pointer{
     cursor: pointer;
 }
+
+th{
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight: 300;
+}
+
+td{
+    font-size: 14px;
+}

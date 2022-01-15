@@ -259,3 +259,9 @@ font-weight:500;
     display: flex;
   }
 }
+
+
+
+.name{
+  color: var(--admin-panel-theme-color);
+}
