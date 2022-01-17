@@ -1,0 +1,32 @@
+.example-headers-align .mat-expansion-panel-header-title,
+.example-headers-align .mat-expansion-panel-header-description {
+  flex-basis: 0;
+}
+
+.example-headers-align .mat-expansion-panel-header-description {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.example-headers-align .mat-form-field + .mat-form-field {
+  margin-left: 8px;
+}
+
+.premable{
+    border: 1px solid #e8e8e8;
+    background: var(--website-theme-color);
+    color: #fff;
+    padding: 1rem 1.4rem;
+}
+
+mat-expansion-panel{
+    margin: 1rem 0;
+}
+
+mat-panel-title{
+    color: var(--website-theme-color);
+}
+
+.next-prev-btns{
+    color:var(--website-theme-color)
+}

@@ -49,8 +49,12 @@
           </li>
 
         <!-- <li class="nav-item">
-          <a class="nav-link" routerLink="/login">Admin Panel</a>
-        </li> -->
+          <a class="nav-link" [matMenuTriggerFor]="menu">Admin Panel</a>
+        </li>
+        <mat-menu #menu="matMenu">
+          <button mat-menu-item>Item 1</button>
+          <button mat-menu-item>Item 2</button>
+        </mat-menu> -->
       </ul>
     </div>
   </nav>

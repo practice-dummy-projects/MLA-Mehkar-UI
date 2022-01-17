@@ -11,10 +11,29 @@
                   </nav>
         </div>
 
-        <div class="col-md-12">
-            <mat-card class="card shadow mb-4">
-                data will appear here Lorem 
-            </mat-card>
+        <div class="col-md-12 mb-4">
+            <div class="premable  mb-4">
+                premable
+            </div>
+               <mat-accordion class="example-headers-align">
+                <mat-expansion-panel *ngFor="let d of biographyData ; let i=index" [expanded]="step === i" (opened)="setStep(i)" hideToggle>
+                  <mat-expansion-panel-header>
+                    <mat-panel-title>
+                      {{d.title}}
+                    </mat-panel-title>
+                    <mat-panel-description  style="place-content: end;">
+                      <!-- {{d.headline}} -->
+                      <mat-icon>{{d.icon}}</mat-icon>
+                    </mat-panel-description>
+                  </mat-expansion-panel-header>
+                  {{d.biography}}
+                  <mat-action-row>
+                    <button *ngIf="i>0" mat-button class="next-prev-btns" (click)="prevStep()">Previous</button>
+                    <button *ngIf="showHideNextBtn"  mat-button class="next-prev-btns" (click)="nextStep()">Next</button>
+                    <button *ngIf="!showHideNextBtn"  mat-button class="next-prev-btns" (click)="nextStep()">End</button>
+                  </mat-action-row>
+                </mat-expansion-panel>              
+              </mat-accordion>
         </div>
     </div>
 </div>

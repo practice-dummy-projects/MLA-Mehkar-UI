@@ -1,3 +1,4 @@
+import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
 declare let AOS: any;
 @Component({
@@ -7,7 +8,10 @@ declare let AOS: any;
 })
 export class AutobiographyComponent implements OnInit {
 
-  constructor() { }
+  constructor(private httpClient: HttpClient) { }
+
+  biographyData:any=[];
+  arrayLength;
 
   ngOnInit() {
     AOS.init({
@@ -16,6 +20,33 @@ export class AutobiographyComponent implements OnInit {
       easing: 'ease-in-quad',
       delay: 100,
     });
+
+    this.httpClient.get("assets/i18n/biography.json").subscribe(data =>{
+      this.biographyData = data;
+      console.log(this.biographyData.length);
+      this.arrayLength = this.biographyData.length;
+    })
+  }
+
+  step;
+  showHideNextBtn:boolean=true;
+
+  setStep(index: number) {
+    console.log(index);
+    this.step = index;
+    if((index+1) === this.arrayLength){
+      this.showHideNextBtn = false;
+    }else{
+      this.showHideNextBtn = true;
+    }
+  }
+
+  nextStep() {
+    this.step++;
+  }
+
+  prevStep() {
+    this.step--;
   }
 
 }
