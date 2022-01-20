@@ -11,9 +11,14 @@
                   </nav>
         </div>
 
+        <div class="col-md-12 pdfDownload">
+          <span>जीवनचरित्र Pdf मधे डाउनलोड करण्यासाठी येथे क्लिक करा. <a  [href]="biographyPDF" class="pdfLink" target="_blank">Click here !</a></span>
+        </div>
+
         <div class="col-md-12 mb-4">
             <div class="premable  mb-4">
-                premable
+                <div class="premableTitle">{{premableTitle}}</div>
+                <span>{{premable}}</span>
             </div>
                <mat-accordion class="example-headers-align">
                 <mat-expansion-panel *ngFor="let d of biographyData ; let i=index" [expanded]="step === i" (opened)="setStep(i)" hideToggle>

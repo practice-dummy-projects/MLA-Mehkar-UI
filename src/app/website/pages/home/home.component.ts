@@ -1,3 +1,4 @@
+import { HttpClient, HttpClientModule } from '@angular/common/http';
 import { Component, HostListener, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import { NgxSpinnerService } from 'ngx-spinner';
@@ -11,7 +12,7 @@ declare let AOS: any;
 })
 export class HomeComponent implements OnInit {
 
-  constructor(private router: Router, public _snackBar: MatSnackBarComponent, private spinner: NgxSpinnerService, private api: DataServiceService) { }
+  constructor(private httpClient:HttpClient ,private router: Router, public _snackBar: MatSnackBarComponent, private spinner: NgxSpinnerService, private api: DataServiceService) { }
 
   imageArray: any = [
     { imgUrl: "https://media.istockphoto.com/photos/political-speech-picture-id622974056?b=1&k=20&m=622974056&s=170667a&w=0&h=LlhQ64SOnmPbg6YNg9NeWXWIY6QsUQzqLhR2vfy7YHo=" },
@@ -37,6 +38,8 @@ export class HomeComponent implements OnInit {
   itemsPerPage = 3;
   currentPage = 1;
   totalItems;
+  premable;
+  premableTitle;
 
   ngOnInit() {
     AOS.init({
@@ -44,6 +47,11 @@ export class HomeComponent implements OnInit {
       duration: 300,
       easing: 'ease-in-quad',
       delay: 100,
+    });
+
+    this.httpClient.get("assets/i18n/biographyPremable.json").subscribe(data =>{
+      this.premableTitle = data[0].title;
+      this.premable = data[0].premable;
     });
 
     this.getNewsData();

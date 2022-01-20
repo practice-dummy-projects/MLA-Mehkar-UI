@@ -30,3 +30,22 @@ mat-panel-title{
 .next-prev-btns{
     color:var(--website-theme-color)
 }
+
+
+.pdfDownload{
+  margin: 20px 0;
+  letter-spacing: 1px;
+  color: grey;
+}
+
+.pdfLink{
+  color: var(--website-theme-color);
+  cursor: pointer;
+}
+
+.premableTitle{
+  font-size: 20px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
