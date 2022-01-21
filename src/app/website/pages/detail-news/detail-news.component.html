@@ -1,35 +1,78 @@
 <div class="container">
     <div class="row">
         <div class="col-md-12">
-                <nav aria-label="breadcrumb">
-                    <ol class="breadcrumb">
-                      <li class="breadcrumb-item"><a routerLink="/home">
-                          <mat-icon class="home-breadcrumb">home</mat-icon>
-                      </a></li>
-                      <li class="breadcrumb-item"><a routerLink="/news">बातम्या</a></li>
-                      <li class="breadcrumb-item active breadcrumb-active" aria-current="page">संपूर्ण बातमी</li>
-                    </ol>
-                  </nav>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a routerLink="/home">
+                            <mat-icon class="home-breadcrumb">home</mat-icon>
+                        </a></li>
+                    <li class="breadcrumb-item"><a routerLink="/news">बातम्या</a></li>
+                    <li class="breadcrumb-item active breadcrumb-active" aria-current="page">संपूर्ण बातमी</li>
+                </ol>
+            </nav>
         </div>
 
         <div class="col-md-12">
-            <mat-card  class="card shadow mb-4">
+            <mat-card class="card shadow mb-4">
                 <div class="mb-2" *ngFor="let d of newsArray">
-                    <div class="row" >
-                        <div  class="col-md-4">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="imgBox">
+                                <img [src]="d.image" alt="">
+                            </div>
+                            <button routerLink="/news" class="mt-2 mt-md-0" id="goToTop" matTooltip="Back"><i
+                                    class="fa fa-arrow-circle-left"></i>&nbsp;मागे जा</button>
+                            <div class="date my-1">Posted on : {{d.dateOfEntry | date}}</div>
+                            <span class="subtitle-font-css">{{d.title}}</span>
+                            <div class="sub-info-font-css py-1">{{d.news}}</div>
+                        </div>
+                        <!-- <div  class="col-md-4">
                             <div class="imgBox">
                                 <img [src]="d.image" alt="">
                             </div>
                         </div>
                         <div  class="col-md-8">
-                            <button routerLink="/news" class="mt-2 mt-md-0" id="goToTop" matTooltip="Back"><i class="fa fa-arrow-circle-left"></i>&nbsp;मागे जा</button>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button routerLink="/news" class="mt-2 mt-md-0" id="goToTop" matTooltip="Back"><i class="fa fa-arrow-circle-left"></i>&nbsp;मागे जा</button>
+                                <a matTooltip="Share on whatsapp" (click)="shareOnWhatsapp(d)" [href]="whatsappSharePpost"  target="_blank"><mat-icon>share</mat-icon></a>
+                            </div>
                             <div class="date mt-1">{{d.dateOfEntry | date}}</div>
                             <span class="subtitle-font-css">{{d.title}}</span>
                             <p class="sub-info-font-css">{{d.news}}</p>
-                        </div>
+                        </div> -->
                     </div>
-                </div> 
+                    <hr>
+                    <div class="row">
+                        <div class="col-md-12">
+                            <!-- <small class="commentsLabel">{{d.comments.length}} Comments</small><br> -->
+                            <div class="d-flex align-items-center">
+                                <mat-form-field class="example-full-width"  appearance="outline">
+                                    <mat-label>Post Your Comment Here...</mat-label>
+                                    <input matInput  #comment="ngModel" name="comment" [(ngModel)]="obj.comment"
+                                        placeholder="">
+                                </mat-form-field>
+                                <button id="postCommentBtn" (click)="submitComment(d)">Post</button>
+                            </div>
+                         <hr>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="othercommentsLabel">Others ({{d.comments.length}} Comments)</div>
+                            <div class="row commentBlock" *ngFor="let d of comments">
+                            <div class="col-md-12">
+                                <div class="imgBoxForComments">
+                                    <img src="../../../../assets/images/logo3.jpg" alt="">
+                                </div>
+                                <span class="commentBy">{{d.userName}}</span><br>
+                                <span class="date">{{d.dateOfEntry | date}}</span> <br>
+                                <span class="comment">{{d.comment}}</span>
+                            </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
             </mat-card>
         </div>
     </div>
 </div>
+

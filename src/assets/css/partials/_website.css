@@ -54,6 +54,12 @@
         font-weight: 600;
     }
 
+    .commentsLabel{
+        color: var(--website-theme-color);
+        cursor: pointer;
+        font-weight: 400;
+    }
+
     .view-all-news{
         color: var(--website-theme-color);
         text-align: end;

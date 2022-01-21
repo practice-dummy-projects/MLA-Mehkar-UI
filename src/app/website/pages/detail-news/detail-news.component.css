@@ -1,13 +1,17 @@
 .imgBox{
     height: 200px;
     width: auto;
+    float: right;
+    padding: 10px;
 }
+
 
 .imgBox img{
 	position: relative;
 	object-fit: contain;
 	height: 100%;
 	width: 100%;
+    
 }
 
 .date{
@@ -32,4 +36,68 @@
     border-radius: 2px;
     font-size: 14px;
     letter-spacing: 1px;
+}
+
+#postCommentBtn{
+    border: none;
+    outline: none;
+    background-color: var(--website-theme-color);
+    color: white;
+    cursor: pointer;
+    /* padding: 14px; */
+    border-radius: 2px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    padding: 5px;
+    margin: 0 0 0 1rem;
+}
+
+
+::ng-deep .mat-form-field-wrapper {
+    padding-bottom: 0.34375em;
+}
+
+.imgBoxForComments{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    float: left;
+    margin: 0 1rem 0 0;
+}
+
+.imgBoxForComments img{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.othercommentsLabel{
+        color: var(--website-theme-color);
+        cursor: pointer;
+        font-weight: 400;
+        font-size: 13px;
+        letter-spacing: 0.5px;
+}
+
+.commentBlock{
+    background: #f8f9fa;
+    margin: 1rem 0;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+.commentBy{
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    color: var(--website-theme-color);
+}
+
+.comment{
+    font-size: 14px;
+    letter-spacing: 1px;
+    font-weight: 400;
+    color: darkslategray;
 }

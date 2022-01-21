@@ -1,5 +1,6 @@
 import { HttpClient, HttpClientModule } from '@angular/common/http';
 import { Component, HostListener, OnInit } from '@angular/core';
+import { DomSanitizer } from '@angular/platform-browser';
 import { Router } from '@angular/router';
 import { NgxSpinnerService } from 'ngx-spinner';
 import { DataServiceService } from 'src/app/services/api-data-service';
@@ -12,7 +13,7 @@ declare let AOS: any;
 })
 export class HomeComponent implements OnInit {
 
-  constructor(private httpClient:HttpClient ,private router: Router, public _snackBar: MatSnackBarComponent, private spinner: NgxSpinnerService, private api: DataServiceService) { }
+  constructor(private domSanitizer : DomSanitizer,private httpClient:HttpClient ,private router: Router, public _snackBar: MatSnackBarComponent, private spinner: NgxSpinnerService, private api: DataServiceService) { }
 
   imageArray: any = [
     { imgUrl: "https://media.istockphoto.com/photos/political-speech-picture-id622974056?b=1&k=20&m=622974056&s=170667a&w=0&h=LlhQ64SOnmPbg6YNg9NeWXWIY6QsUQzqLhR2vfy7YHo=" },
@@ -24,6 +25,7 @@ export class HomeComponent implements OnInit {
     { imgUrl: "https://media.istockphoto.com/photos/political-speech-picture-id622974056?b=1&k=20&m=622974056&s=170667a&w=0&h=LlhQ64SOnmPbg6YNg9NeWXWIY6QsUQzqLhR2vfy7YHo=" },
     { imgUrl: "https://media.istockphoto.com/photos/army-colorized-photos-house-of-representatives-washington-dc-picture-id1314780220?b=1&k=20&m=1314780220&s=170667a&w=0&h=K9fpMg23rH7DrSYXgTfFgtMc0fYYR3kvpw0iwPfgxsA=" },
   ];
+
 
 
   newsArray: any = []
@@ -141,6 +143,9 @@ export class HomeComponent implements OnInit {
       this.spinner.hide();
     })
   }
+
+
+
 
 
 }

@@ -31,7 +31,10 @@
                                 <p class="sub-info-font-css ">{{d.news}}</p>
                             </div>
 
-                         <small class="read-more" (click)="viewNews(d)">अधिक वाचा...</small>
+                            <div class="d-flex justify-content-between align-items-center mt-1">
+                                <small class="read-more" (click)="viewNews(d)">अधिक वाचा...</small>
+                                <small class="commentsLabel" (click)="viewNews(d)">{{d.comments.length}} Comments</small>
+                              </div>
                         </div>
                     </div>
                 </mat-card>
