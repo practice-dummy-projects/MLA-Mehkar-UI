@@ -394,6 +394,26 @@ export class DataServiceService {
 			});
 		});
 	}
+
+	patchData(api ,input){
+		return new Promise((resolve, reject) => {
+			let headers = new HttpHeaders();
+			if(!input.token){
+				this.loadUserCredentials();
+			}else{
+				this.AuthToken=input.token;
+			}
+			headers = headers.set('x-access-token',  this.AuthToken);
+			this.http.patch(this.serverPath + api  , input, { headers : headers })
+			.subscribe(data => {
+				resolve(data);
+			}, err => {
+				reject(err);
+			});
+		});
+	}
+
+	
 	deleteData(api, id){
 		return new Promise((resolve, reject) => {
 			// var headers = new Headers();

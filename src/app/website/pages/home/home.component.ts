@@ -34,7 +34,7 @@ export class HomeComponent implements OnInit {
   info: any = {
     name: '',
     email: '',
-    pin: ''
+    pin: '',
   }
 
   itemsPerPage = 3;
@@ -62,6 +62,7 @@ export class HomeComponent implements OnInit {
   }
 
   onClickSubmit(newsletterForm, info) {
+    this.spinner.show();
     if (newsletterForm.invalid) {
       this._snackBar.openSnackBar('Enter details!', 'Close', 'red-snackbar');
     } else {
@@ -70,11 +71,15 @@ export class HomeComponent implements OnInit {
        console.log(data);
        if(data.status=='201'){
         this._snackBar.openSnackBar(data.message, 'Close', 'red-snackbar');
+        this.spinner.hide();
        }else{
         this._snackBar.openSnackBar('Subscribed newsletter successfully !', 'Close', 'green-snackbar');
         newsletterForm.formDirective.resetForm();
+        this.spinner.hide();
        }
       
+    },err=>{
+      this.spinner.hide();
     })
 
     }

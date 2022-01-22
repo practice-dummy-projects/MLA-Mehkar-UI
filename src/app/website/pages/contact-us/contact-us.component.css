@@ -1,0 +1,65 @@
+.demo-bg {
+	opacity: 0.6;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: auto;
+  }
+
+  .demo-wrap {
+	overflow: hidden;
+	position: relative;
+  }
+
+  .form{
+	background-color: #fff;
+	margin: 1rem;
+    padding: 1rem;
+}
+
+@media (max-width:600px){
+    .form{
+        margin: 0;
+    }
+}
+
+.demo-content {
+	position: relative;
+  }
+
+  .address-icon{
+      color: var(--website-theme-color);
+      font-size: 22px;
+  }
+
+  .addressText{
+    font-size: 15px;
+    letter-spacing: 1px;
+    color: cadetblue;
+  }
+
+  .address{
+    margin-left: 26px;
+    color: grey;
+    letter-spacing: 0.5px;
+    font-size: 13px;
+  }
+
+  .social-icons{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    padding: 0;
+}
+
+.social-icons li{
+    margin : 0;
+    cursor: pointer;
+    color: var(--website-theme-color);
+    margin:0 8px;
+}
+
+a i{
+    color: var(--website-theme-color);
+}

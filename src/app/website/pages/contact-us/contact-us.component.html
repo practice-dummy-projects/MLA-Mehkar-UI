@@ -1,19 +1,121 @@
 <div class="container">
     <div class="row">
         <div class="col-md-12">
-                <nav aria-label="breadcrumb">
-                    <ol class="breadcrumb">
-                      <li class="breadcrumb-item"><a routerLink="/home">
-                          <mat-icon class="home-breadcrumb">home</mat-icon>
-                      </a></li>
-                      <li class="breadcrumb-item active breadcrumb-active" aria-current="page">संपर्क</li>
-                    </ol>
-                  </nav>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a routerLink="/home">
+                            <mat-icon class="home-breadcrumb">home</mat-icon>
+                        </a></li>
+                    <li class="breadcrumb-item active breadcrumb-active" aria-current="page">संपर्क</li>
+                </ol>
+            </nav>
         </div>
 
         <div class="col-md-12">
-            <mat-card class="card shadow mb-4">
-                data will appear here Lorem 
+            <mat-card class="card shadow mb-4 demo-wrap ">
+                <img class="demo-bg"
+                    src="https://media.istockphoto.com/photos/political-speech-picture-id622974056?b=1&k=20&m=622974056&s=170667a&w=0&h=LlhQ64SOnmPbg6YNg9NeWXWIY6QsUQzqLhR2vfy7YHo="
+                    alt="">
+
+
+                <div class="col-md-12">
+                    <span class="title-font-css text-white">संपर्क करा</span>
+                    <div class="row">
+
+                        <div class="col-md-6 form demo-content">
+                            <form #newsletterForm="ngForm" (ngSubmit)="onClickSubmit(newsletterForm,info)">
+
+                                <mat-form-field class="example-full-width" appearance="outline">
+                                    <mat-label>Full Name</mat-label>
+                                    <input #name="ngModel" name="name" [(ngModel)]="info.name" required class="input"
+                                        matInput placeholder="">
+                                    <mat-error *ngIf="name?.invalid && (name.dirty || name.touched)">
+                                        <div class="error" *ngIf="name.errors.required">Name required</div>
+                                    </mat-error>
+                                </mat-form-field>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <mat-form-field class="example-full-width" appearance="outline">
+                                            <mat-label>City / Village</mat-label>
+                                            <input #city="ngModel" name="city" [(ngModel)]="info.city" required
+                                                class="input" matInput placeholder="">
+                                            <mat-error *ngIf="city?.invalid && (city.dirty || city.touched)">
+                                                <div class="error" *ngIf="city.errors.required">city required</div>
+                                            </mat-error>
+                                        </mat-form-field>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <mat-form-field class="example-full-width" appearance="outline">
+                                            <mat-label>PIN Code</mat-label>
+                                            <input #pin="ngModel" name="pin" [(ngModel)]="info.pin" required
+                                                maxlength="6" pattern="[0-9]{6}" class="input" matInput placeholder="">
+                                            <mat-error *ngIf="pin?.invalid && (city.dirty || city.touched)">
+                                                <div class="error" *ngIf="pin.errors.required">city required</div>
+                                                <div class="error" *ngIf="pin.errors.pattern">Enter Valid PIN</div>
+                                            </mat-error>
+                                        </mat-form-field>
+                                    </div>
+                                </div>
+
+
+
+
+
+                                <mat-form-field class="example-full-width" appearance="outline">
+                                    <mat-label>Description</mat-label>
+                                    <textarea rows="4" #description="ngModel" name="description"
+                                        [(ngModel)]="info.description" required class="input" matInput
+                                        placeholder=""></textarea>
+                                    <mat-error
+                                        *ngIf="description?.invalid && (description.dirty || description.touched)">
+                                        <div class="error" *ngIf="description.errors.required">Description required
+                                        </div>
+                                    </mat-error>
+                                </mat-form-field>
+
+                                <button class="newsletter-subscribe-btn w-100">Submit</button>
+                            </form>
+                        </div>
+
+                        <div class="col-md-5 form demo-content">
+                            <div class="d-flex align-items-center">
+                                <mat-icon class="address-icon">location_on</mat-icon><span class="ml-1 addressText">Home
+                                    Address</span>
+                            </div>
+                            <p class="address">Sambhaji nagar <br> dongaon road mehkar, near shriram vidya mandir, pin
+                                code 443301</p>
+                            <hr>
+                            <div class="d-flex align-items-center">
+                                <mat-icon class="address-icon">business_center</mat-icon><span class="ml-1 addressText">Office
+                                    Address</span>
+                            </div>
+                            <p class="address">Sambhaji nagar <br> dongaon road mehkar, near shriram vidya mandir, pin
+                                code 443301</p>
+                            <hr>
+                            <div class="d-flex align-items-center">
+                                <mat-icon class="address-icon">phone_android</mat-icon><span
+                                    class="ml-1 addressText">Contact</span>
+                            </div>
+                            <p class="address">9030903909</p>
+                            <hr>
+
+                            <!-- <div class="col-md-12"> -->
+                                <ul class="social-icons">
+                                    <li matTooltip="facebook"><a href="https://www.google.com" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                                    <li matTooltip="instagram"><a href="https://www.google.com" target="_blank"><i class="fa fa-instagram"></i></a></li>
+                                    <li matTooltip="twitter"><a href="https://www.google.com" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                                    <li matTooltip="youtube"><a href="https://www.google.com" target="_blank"><i class="fa fa-youtube"></i></a></li>                
+                                </ul>
+                            <!-- </div> -->
+
+                        </div>
+                    </div>
+
+                </div>
+
+
             </mat-card>
         </div>
     </div>

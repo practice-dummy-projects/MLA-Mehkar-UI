@@ -1,0 +1,24 @@
+mat-icon{
+    margin: 3px 5px 0 0;
+    color: var(--admin-theme-color);
+}
+
+h4{
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+mat-dialog-actions{
+    place-content: end;
+}
+
+
+
+.message{
+    margin-top: 0;
+    margin-bottom: 0rem;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    color: darkslategrey;
+}

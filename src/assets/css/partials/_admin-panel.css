@@ -27,6 +27,13 @@
     background: var(--admin-panel-theme-color)
 }
 
+.admin-theme-cancel-btn{
+    border: 1px solid grey;
+    padding: 5px 1rem;
+    color: grey;
+    background: #fff
+}
+
 .admin-theme-viewhide-btn{
     font-size: 14px;
     border: 1px solid grey;
@@ -49,5 +56,12 @@ th{
 }
 
 td{
+    font-size: 14px;
+}
+
+.msg{
+    text-align: center;
+    background: lightgrey;
+    padding: 0.5rem;
     font-size: 14px;
 }

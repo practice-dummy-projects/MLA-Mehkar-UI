@@ -7,6 +7,7 @@ import { NewsControlComponent } from './news-control/news-control.component';
 import { GalleryControlComponent } from './gallery-control/gallery-control.component';
 import { NewsletterSubscribersComponent } from './newsletter-subscribers/newsletter-subscribers.component';
 import { UploadPdfComponent } from './upload-pdf/upload-pdf.component';
+import { ComplaintsAndRequestsComponent, remarkdialog } from './complaints-and-requests/complaints-and-requests.component';
 
 
 console.log('test')
@@ -16,10 +17,12 @@ export const routes : Routes =[
   {path:'gallery-control',component:GalleryControlComponent},
   {path:'newsletter-subscribers',component:NewsletterSubscribersComponent},
   {path:'upload-pdf',component:UploadPdfComponent},
+  {path:'complaints-and-requests',component:ComplaintsAndRequestsComponent},
 ];
 
 @NgModule({
-  declarations: [TestformComponent, NewsControlComponent, GalleryControlComponent, NewsletterSubscribersComponent, UploadPdfComponent],
+  declarations: [TestformComponent, NewsControlComponent, GalleryControlComponent, NewsletterSubscribersComponent, UploadPdfComponent, ComplaintsAndRequestsComponent, remarkdialog],
+  entryComponents: [remarkdialog],
   imports: [
     CommonModule ,
     RouterModule.forChild(routes),
