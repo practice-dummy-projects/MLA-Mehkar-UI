@@ -1,7 +1,7 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Routes, RouterModule } from '@angular/router';
-import { LoginComponent } from './login/login.component';
+import { LoginComponent, verificationdailogue } from './login/login.component';
 import { WebsiteHeaderComponent } from './website-header/website-header.component';
 import { WebsiteFooterComponent } from './website-footer/website-footer.component';
 import { FrameComponent } from './frame/frame.component';
@@ -24,7 +24,8 @@ import { MatModule } from '../services/mat.module';
 
 
 @NgModule({
-  declarations: [ LoginComponent, WebsiteHeaderComponent, WebsiteFooterComponent, FrameComponent],
+  declarations: [ LoginComponent, WebsiteHeaderComponent, WebsiteFooterComponent, FrameComponent, verificationdailogue],
+  entryComponents: [verificationdailogue],
   imports: [
     CommonModule,
     RouterModule.forChild(routes),

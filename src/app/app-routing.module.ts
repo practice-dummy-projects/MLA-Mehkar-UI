@@ -1,6 +1,8 @@
 import { NgModule } from '@angular/core';
 import { Routes, RouterModule } from '@angular/router';
+import { LoginAlertComponent } from './alerts/login-alert/login-alert.component';
 import { AuthGuard } from './services/auth.guard';
+import { MatModule } from './services/mat.module';
 
 const routes: Routes = [
   {
@@ -16,8 +18,10 @@ const routes: Routes = [
 ];
 @NgModule({
   
-  imports: [RouterModule.forRoot(routes, { useHash: true,scrollPositionRestoration: 'top'  })],
+  imports: [MatModule,RouterModule.forRoot(routes, { useHash: true,scrollPositionRestoration: 'top'  })],
   exports: [RouterModule],
+  declarations: [LoginAlertComponent],
+  entryComponents: [LoginAlertComponent]
   
 })
 export class AppRoutingModule { }

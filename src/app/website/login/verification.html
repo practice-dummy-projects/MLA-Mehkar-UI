@@ -1,0 +1,19 @@
+
+<div class="col-md-12"> 
+    <span>
+        <h3>Verify Email</h3>
+    </span>
+    <hr>
+    <small class="text-muted">Enter 6 digit OTP sent on <span class="text-info">&nbsp;{{data.email}}</span></small>
+        <div class="example-container ">
+            <mat-form-field class="fields example-full-width"  appearance="outline">
+                <mat-label>OTP</mat-label>
+                <input #email="ngModel" name="email" [(ngModel)]="email_OTP" maxlength="6" required   class="input" matInput >
+             <mat-error *ngIf="email?.invalid && (email.dirty || email.touched)">
+                <div class="error" *ngIf="email.errors.required">OTP required</div>
+            </mat-error>
+        </mat-form-field>
+        </div>
+        <button class="submitBtn"  type="button"  (click)="verification()" >Verify</button>
+</div>
+    
