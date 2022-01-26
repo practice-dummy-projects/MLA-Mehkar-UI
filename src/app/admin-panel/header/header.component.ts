@@ -1,7 +1,7 @@
 import { MediaMatcher } from '@angular/cdk/layout';
 import { ChangeDetectorRef, Component, OnDestroy, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-
+declare let AOS: any;
 @Component({
   selector: 'app-header',
   templateUrl: './header.component.html',
@@ -11,6 +11,12 @@ export class HeaderComponent implements OnInit ,OnDestroy {
 
 
   ngOnInit() {
+    AOS.init({
+      offset: 200,
+      duration: 800,
+      easing: 'ease-in-quad',
+      delay: 100,
+    });
   }
   mobileQuery: MediaQueryList;
 

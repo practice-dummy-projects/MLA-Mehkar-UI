@@ -2,7 +2,7 @@
     <div class="row">
         <div class="col-md-12">
             <div class="title d-flex justify-content-between">
-                <span>&nbsp;&nbsp;News & Posts</span>
+                <span>&nbsp;&nbsp;Newsletter Subscribers</span>
             </div>
         </div>
     </div>
@@ -10,7 +10,7 @@
 
 <hr>
 
-    <div class="container mb-4 pb-1" style="overflow: hidden;">          
+    <div data-aos="fade-up" class="container mb-4 pb-1" style="overflow: hidden;">          
         <div class="row  p-0 m-0">
           <div class="col-md-12 p-0 m-0">
             <div class="table-responsive">
@@ -28,12 +28,13 @@
                   <tr
                     *ngFor="let d of dataArray | paginate: { itemsPerPage: itemsPerPage, currentPage: currentPage ,totalItems:totalItems};let i=index">
                     <td>{{d.dateOfEntry | date}}</td>
-                    <td>{{d.name}}</td>
+                    <td>{{d.name | titlecase}}</td>
                     <td>{{d.email}}</td>
                     <td>{{d.pin}}</td>
                   </tr>
                 </tbody>
               </table>
+              <div class="msg" *ngIf="dataArray.length<1">No subscribers yet !</div>
             </div>
           </div>
         </div>

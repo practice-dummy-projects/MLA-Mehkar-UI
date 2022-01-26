@@ -1,4 +1,5 @@
 import { Component, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 declare let AOS: any;
 @Component({
   selector: 'app-website-footer',
@@ -7,7 +8,10 @@ declare let AOS: any;
 })
 export class WebsiteFooterComponent implements OnInit {
 
-  constructor() { }
+  constructor(private route:Router) { }
+
+  user:any=[];
+  isloggedIn:boolean;
 
   ngOnInit() {
     AOS.init({
@@ -16,6 +20,18 @@ export class WebsiteFooterComponent implements OnInit {
       easing: 'ease-in-quad',
       delay: 100,
     });
+
+    this.user=JSON.parse(window.sessionStorage.getItem('user'));
+    if(this.user){
+      this.isloggedIn=true;
+    }else{
+      this.isloggedIn=false;
+    }
+  }
+
+  logout(){
+    window.sessionStorage.clear();
+    this.route.navigate(['/login']);
   }
 
 }

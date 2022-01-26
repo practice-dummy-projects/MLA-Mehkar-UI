@@ -36,14 +36,14 @@
   </mat-toolbar>
   
   <mat-sidenav-container class="ERP-sidenav-container" [style.marginTop.px]="mobileQuery.matches ? 5 : 0">
-    <mat-sidenav #snav [mode]="mobileQuery.matches ? 'over' : 'side'" [fixedInViewport]="mobileQuery.matches"
+    <mat-sidenav data-aos="fade-right" #snav [mode]="mobileQuery.matches ? 'over' : 'side'" [fixedInViewport]="mobileQuery.matches"
       fixedTopGap="56" opened="true">
       <mat-nav-list>
         <app-sidenav></app-sidenav>
       </mat-nav-list>
     </mat-sidenav>
   
-    <mat-sidenav-content class="p-2">
+    <mat-sidenav-content  class="p-2">
       <router-outlet></router-outlet>
     </mat-sidenav-content>
   </mat-sidenav-container>

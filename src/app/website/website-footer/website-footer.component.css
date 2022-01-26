@@ -4,3 +4,103 @@ small{
     font-weight: 200;
     color: #fff;
 }
+
+
+
+
+
+.imgBox{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    width: auto;
+    justify-content: left;
+  }
+
+.imgBox img{
+    position: relative;
+    height: 100%;
+    width:auto;
+  }
+
+/* 
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    font-size: 12px;
+    line-height: 30px;
+    transition: 2s all linear;
+}
+
+
+ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.5s all linear;
+}
+
+ul li a:hover{
+    color: orange;
+    text-decoration: underline;
+} */
+
+
+
+p{
+    font-size: 14px;
+}
+
+a{
+    color: lightgrey;
+}
+ul{
+    list-style: none;
+    line-height: 30px;
+}
+ul li{
+    font-size: 14px;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    color: grey;
+}
+
+ul li:hover{
+    color: black;
+}
+
+ul li:first-child{
+    color: var(--website-theme-color);
+}
+
+
+.imgBoxFooter{
+    height: auto;
+    width: 7rem;
+    margin-top: 1rem;
+}
+
+.imgBoxFooter img{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    object-fit: contain;
+}
+
+
+.titleName{
+    font-size: 15px;
+    color:#6c757d;
+    font-weight: 700;
+}
+
+.degree{
+    font-size: 12px;
+    color: grey;
+}
+
+.contactus{
+    line-height: 22px;
+}

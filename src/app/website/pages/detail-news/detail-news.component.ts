@@ -37,7 +37,12 @@ export class DetailNewsComponent implements OnInit {
   obj:any={
     comment:''
   }
+
+  user:any=[];
+  
   ngOnInit() {
+    this.user=JSON.parse(window.sessionStorage.getItem('user'));
+    console.log(this.user.data);
   }
 
   whatsappSharePpost;
@@ -53,9 +58,9 @@ export class DetailNewsComponent implements OnInit {
     this.spinner.show();
     console.log(d);
     let info:any={};
-    info.userID = '1234';
+    info.userID = this.user.data._id;
     info.dateOfEntry = new Date();
-    info.userName = 'Mayur Pagore';
+    info.userName = this.user.data.firstName +' '+ this.user.data.lastName;
     info.comment = this.obj.comment;
     info.newsID = d._id;
     console.log(info);

@@ -2,7 +2,7 @@ import { Component, ElementRef, OnInit, ViewChild } from '@angular/core';
 import { NgxSpinnerService } from 'ngx-spinner';
 import { DataServiceService } from 'src/app/services/api-data-service';
 import { MatSnackBarComponent } from 'src/app/sharecomponent/mat-snack-bar/mat-snack-bar.component';
-
+declare let AOS: any;
 @Component({
   selector: 'app-newsletter-subscribers',
   templateUrl: './newsletter-subscribers.component.html',
@@ -21,6 +21,12 @@ export class NewsletterSubscribersComponent implements OnInit {
   totalItems;
 
   ngOnInit() {
+    AOS.init({
+      offset: 200,
+      duration: 400,
+      easing: 'ease-in-quad',
+      delay: 100,
+    });
     this.user = JSON.parse(window.sessionStorage.getItem('user'));
     this.getData();
   }

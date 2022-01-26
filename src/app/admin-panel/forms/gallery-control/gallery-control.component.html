@@ -10,7 +10,7 @@
 </div>
 
 <hr>
-<mat-card *ngIf="showHide" class="card-margin">
+<mat-card data-aos="fade-up" *ngIf="showHide" class="card-margin">
     <form  class="example-form" #form="ngForm" (ngSubmit)="onClickSubmit(form,obj)">
         <div class="row">
             <div class="col-md-8">
@@ -36,7 +36,7 @@
     </form>    
 </mat-card>
 
-<div *ngIf="!showHide">
+<div data-aos="fade-up" *ngIf="!showHide">
     <div class="container">
         <div class="row d-flex justify-content-start align-items-center">
             <div *ngFor="let d of dataArray | paginate: { itemsPerPage: itemsPerPage, currentPage: currentPage ,totalItems:totalItems};let i=index" class="imgData">

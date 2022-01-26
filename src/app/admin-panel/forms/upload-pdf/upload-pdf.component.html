@@ -10,7 +10,7 @@
 </div>
 
 <hr>
-<mat-card *ngIf="showHide" class="card-margin">
+<mat-card data-aos="fade-up" *ngIf="showHide" class="card-margin">
     <form  class="example-form" #form="ngForm" (ngSubmit)="onClickSubmit(form,obj)">
         <div class="row">
             <div class="col-md-8">
@@ -49,7 +49,7 @@
     </form>    
 </mat-card>
 
-<div *ngIf="!showHide">
+<div data-aos="fade-up" *ngIf="!showHide">
     <div class="container mb-4 pb-1" style="overflow: hidden;">          
         <div class="row  p-0 m-0">
           <div class="col-md-12 p-0 m-0">
@@ -76,6 +76,7 @@
                   </tr>
                 </tbody>
               </table>
+              <div class="msg" *ngIf="dataArray.length<1">No uploads yet !</div>
             </div>
           </div>
         </div>
