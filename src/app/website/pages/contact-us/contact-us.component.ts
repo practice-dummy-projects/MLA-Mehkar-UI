@@ -22,7 +22,8 @@ export class ContactUsComponent implements OnInit {
     city: '',
     pin: '',
     description:'',
-    userID:''
+    userID:'',
+    email:''
   }
 
   user:any=[];
@@ -47,6 +48,7 @@ export class ContactUsComponent implements OnInit {
         this._snackBar.openSnackBar('Enter details!', 'Close', 'red-snackbar');
       } else {
         this.info.userID = data.data._id;
+        this.info.email = data.data.email;
         // console.log(data.data._id);
         // return;
         this.api.postData('/complaints/addComplaint', this.info).then((data: any) => {

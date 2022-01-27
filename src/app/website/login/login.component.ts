@@ -102,6 +102,7 @@ export class LoginComponent implements OnInit {
       data: this.signup
     });
     dialogRef.afterClosed().subscribe(result => {
+      this.showHide=true;
     });
   }
 
@@ -140,7 +141,7 @@ export class verificationdailogue implements OnInit{
       this.apiservice.postData('/user/verifyOTPandRegister', this.userdata).then((data: any) => {
         this._snackBar.openSnackBar('Register Successfully', 'Close', 'green-snackbar');
         this.dialogRef.close();
-        this.route.navigate(['/']);
+        // this.route.navigate(['/']);
         this.spinner.hide();
       }, err => {
         this.spinner.hide();
