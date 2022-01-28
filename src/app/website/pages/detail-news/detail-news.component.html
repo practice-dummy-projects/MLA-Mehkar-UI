@@ -60,7 +60,7 @@
                             <div class="row commentBlock" *ngFor="let d of comments">
                             <div class="col-md-12">
                                 <div class="imgBoxForComments">
-                                    <img src="../../../../assets/images/logo3.jpg" alt="">
+                                    <img [src]="d.profilePic" alt="">
                                 </div>
                                 <span class="commentBy">{{d.userName}}</span><br>
                                 <span class="date">{{d.dateOfEntry | date}}</span> <br>

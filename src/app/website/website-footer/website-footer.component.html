@@ -57,6 +57,7 @@
                 <li [routerLink]="['/aboutus']">About Us</li>
                 <li *ngIf="isloggedIn" (click)="logout()">Logout</li>
                 <li *ngIf="!isloggedIn" (click)="logout()">Login / Signup</li>
+                <li *ngIf="isloggedIn" (click)="editUser()">Setup User Profile</li>
             </ul>
         </div>
 

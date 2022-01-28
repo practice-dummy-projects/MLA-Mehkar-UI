@@ -137,11 +137,11 @@ export class verificationdailogue implements OnInit{
       this._snackBar.openSnackBar('Please Enter OTP', 'Close', 'red-snackbar');
     } else {
       this.userdata.email_OTP = this.email_OTP;
+      // this.userdata.loginType = 'admin';
       this.spinner.show();
       this.apiservice.postData('/user/verifyOTPandRegister', this.userdata).then((data: any) => {
         this._snackBar.openSnackBar('Register Successfully', 'Close', 'green-snackbar');
         this.dialogRef.close();
-        // this.route.navigate(['/']);
         this.spinner.hide();
       }, err => {
         this.spinner.hide();

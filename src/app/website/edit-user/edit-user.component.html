@@ -1,0 +1,67 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                      <li class="breadcrumb-item"><a routerLink="/home">
+                          <mat-icon class="home-breadcrumb">home</mat-icon>
+                      </a></li>
+                      <li class="breadcrumb-item active breadcrumb-active" aria-current="page">Edit User</li>
+                    </ol>
+                  </nav>
+        </div>
+
+        <div class="col-md-12">
+            <mat-card class="card shadow mb-4">
+
+                <form #form="ngForm" (ngSubmit)="onClickSubmit(form,info)">
+
+                    <div class="row">
+                        <div class="col-md-5">
+                                <mat-form-field class="example-full-width" appearance="outline">
+                                    <mat-label>First Name</mat-label>
+                                    <input #firstName="ngModel" name="firstName" [(ngModel)]="info.firstName"  class="input"
+                                        matInput placeholder="">
+                                </mat-form-field>
+                        
+                                <mat-form-field class="example-full-width" appearance="outline">
+                                    <mat-label>Last Name</mat-label>
+                                    <input #lastName="ngModel" name="lastName" [(ngModel)]="info.lastName"  class="input"
+                                        matInput placeholder="">
+                                </mat-form-field>
+
+                                <mat-form-field class="example-full-width" appearance="outline">
+                                    <mat-label>Email</mat-label>
+                                    <input #email="ngModel" name="email" [(ngModel)]="info.email"  class="input"
+                                        matInput placeholder="">
+                                </mat-form-field>
+
+                                <mat-form-field class="example-full-width" appearance="outline">
+                                    <mat-label>Contact No</mat-label>
+                                    <input #mobileNo="ngModel" name="mobileNo" [(ngModel)]="info.mobileNo"  class="input"
+                                        matInput placeholder="">
+                                </mat-form-field>
+
+                                    <label for="exampleFormControlFile1" class="fileUploadLabel">Upload Profile Picture</label> <br>
+                                    <input class="file-upload mt-1" #uploader1 type="file"  (change)="uploadprofile($event,'image')"
+                                        accept="image/*">
+
+                                        <button class="newsletter-subscribe-btn w-100 mt-1">Update</button>
+                        
+                        </div>
+
+                        <div class="col-md-7">
+                            <div class="imgBox">
+                                <img [src]="profilePic" alt="">
+                            </div>
+                        </div>
+                       
+                    </div>           
+
+                    
+                </form>
+                    
+            </mat-card>
+        </div>
+    </div>
+</div>

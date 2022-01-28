@@ -34,4 +34,8 @@ export class WebsiteFooterComponent implements OnInit {
     this.route.navigate(['/login']);
   }
 
+  editUser(){
+    this.route.navigate(['/edit-user']);
+  }
+
 }

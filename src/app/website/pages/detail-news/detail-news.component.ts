@@ -63,6 +63,7 @@ export class DetailNewsComponent implements OnInit {
     info.userName = this.user.data.firstName +' '+ this.user.data.lastName;
     info.comment = this.obj.comment;
     info.newsID = d._id;
+    info.profilePic = this.user.data.profilePic;
     console.log(info);
     this.api.postData('/news/addCommentToNews',info).then((data:any)=>{
       console.log(data);
@@ -86,6 +87,10 @@ export class DetailNewsComponent implements OnInit {
       this.newsArray = data.data;
       this.comments = this.newsArray[0].comments;
       this.comments = this.comments.reverse();
+      
+      this.comments.forEach(element => {
+        element.profilePic = this.api.serverBase+'/'+element.profilePic;
+      });
       console.log(this.comments);
       this.spinner.hide();
     },err=>{
