@@ -79,9 +79,12 @@
                 </mat-form-field>
 
                 <mat-form-field class="example-full-width" appearance="outline">
-                    <mat-label>mobileNo</mat-label>
-                    <input  #mobileNo="ngModel" name="mobileNo" [(ngModel)]="signup.mobileNo"   class="input" matInput placeholder="">
-            </mat-form-field>
+                    <mat-label>Mobile No</mat-label>
+                    <input  #mobileNo="ngModel" name="mobileNo" [(ngModel)]="signup.mobileNo" pattern="[0-9]{10}"  class="input" matInput placeholder="">
+                    <mat-error *ngIf="mobileNo?.invalid && (mobileNo.dirty || mobileNo.touched)">
+                        <div class="error" *ngIf="mobileNo.errors.pattern">Enter Valid Contact no</div>
+                    </mat-error>
+                </mat-form-field>
 
                 <mat-form-field class="example-full-width" appearance="outline">
                     <mat-label>Password</mat-label>
