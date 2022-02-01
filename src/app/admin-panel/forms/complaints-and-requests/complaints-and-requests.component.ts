@@ -21,6 +21,8 @@ export class ComplaintsAndRequestsComponent implements OnInit {
   completedDataArray:any=[];
   itemsPerPage = 10;
   currentPage = 1;
+  itemsPerPage2 = 10;
+  currentPage2 = 1;
   totalItems;
   showHide:boolean=true;
 
@@ -47,6 +49,12 @@ export class ComplaintsAndRequestsComponent implements OnInit {
     this.getcompletedData();
   }
 
+  pageChange2(e){
+    this.currentPage2 = e;
+    this.getData();
+    this.getcompletedData();
+  }
+
   getData(){
     this.spinner.show();
     let info:any={};
@@ -66,8 +74,8 @@ export class ComplaintsAndRequestsComponent implements OnInit {
   getcompletedData(){
     this.spinner.show();
     let info:any={};
-    info.itemsPerPage = this.itemsPerPage;
-    info.currentPage = this.currentPage;
+    info.itemsPerPage = this.itemsPerPage2;
+    info.currentPage = this.currentPage2;
     this.api.getData('/complaints/getResolvedComplaints',info).then((data:any)=>{
       this.completedDataArray=data.data;
       this.totalItems = data.totalItems;
