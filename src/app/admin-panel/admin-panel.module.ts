@@ -6,10 +6,12 @@ import { DashboardComponent } from './dashboard/dashboard.component';
 import { HeaderComponent } from './header/header.component';
 import { SidenavComponent } from './sidenav/sidenav.component';
 import { MatModule } from '../services/mat.module';
+import { AuthGuard } from '../services/auth.guard';
 
 export const routes : Routes =[
   {
     path:'',
+    canActivate:[AuthGuard],
     component:HeaderComponent,
 
     children: [

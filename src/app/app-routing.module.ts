@@ -11,7 +11,6 @@ const routes: Routes = [
   },
   {
     path:'admin' ,
-    canActivate:[AuthGuard] ,
     loadChildren:'./admin-panel/admin-panel.module#AdminPanelModule'
   }
  

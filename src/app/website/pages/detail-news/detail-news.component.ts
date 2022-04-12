@@ -55,24 +55,34 @@ export class DetailNewsComponent implements OnInit {
   }
 
   submitComment(d){
-    this.spinner.show();
-    console.log(d);
-    let info:any={};
-    info.userID = this.user.data._id;
-    info.dateOfEntry = new Date();
-    info.userName = this.user.data.firstName +' '+ this.user.data.lastName;
-    info.comment = this.obj.comment;
-    info.newsID = d._id;
-    info.profilePic = this.user.data.profilePic;
-    console.log(info);
-    this.api.postData('/news/addCommentToNews',info).then((data:any)=>{
-      console.log(data);
-      this.obj.comment='';
-      this.spinner.hide();
-      this.getData(d);
-    },err=>{
-      this.spinner.hide();
-    })
+    if(this.user){
+      if(this.obj.comment.length<1){
+        this._snackBar.openSnackBar('Comment cannot be blank !','Close','red-snackbar');
+      }else{
+        this.spinner.show();
+        console.log(d);
+        let info:any={};
+        info.userID = this.user.data._id;
+        info.dateOfEntry = new Date();
+        info.userName = this.user.data.firstName +' '+ this.user.data.lastName;
+        info.comment = this.obj.comment;
+        info.newsID = d._id;
+        info.profilePic = this.user.data.profilePic;
+        console.log(info);
+        this.api.postData('/news/addCommentToNews',info).then((data:any)=>{
+          console.log(data);
+          this.obj.comment='';
+          this.spinner.hide();
+          this.getData(d);
+        },err=>{
+          this.spinner.hide();
+        })
+      }
+
+    }else{
+      this._snackBar.openSnackBar('Login to comment !','Close','red-snackbar');
+    }
+
   }
 
   getData(d){
